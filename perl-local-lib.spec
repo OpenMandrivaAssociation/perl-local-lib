@@ -1,15 +1,14 @@
 %define upstream_name    local-lib
-%define upstream_version 2.000011
 
 Name:       perl-%{upstream_name}
-Version:    %perl_convert_version %{upstream_version}
-Release:    3
+Version:    2.000029
+Release:    1
 
 Summary:    create and use a local lib/ for perl modules with PERL5LIB
 License:    GPL+ or Artistic
 Group:      Development/Perl
 Url:        https://search.cpan.org/dist/%{upstream_name}
-Source0:    http://www.cpan.org/modules/by-module/local/%{upstream_name}-%{upstream_version}.tar.gz
+Source0:    https://cpan.metacpan.org/authors/id/H/HA/HAARG/local-lib-%{version}.tar.gz
 
 BuildRequires:	make
 BuildRequires: perl(CPAN)
@@ -40,17 +39,17 @@ hasn't applied a patch to a module of theirs that you need for your
 application.
 
 %prep
-%setup -q -n %{upstream_name}-%{upstream_version}
+%setup -q -n %{upstream_name}-%{version}
 
 %build
-%{__perl} Makefile.PL INSTALLDIRS=vendor
+perl Makefile.PL INSTALLDIRS=vendor
 %make
 
 # %check
 # %make test
 
 %install
-%makeinstall_std
+%make_install
 
 %files
 %doc Changes META.yml
