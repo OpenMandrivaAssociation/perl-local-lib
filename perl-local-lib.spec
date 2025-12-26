@@ -17,6 +17,7 @@ BuildRequires: perl(ExtUtils::Install)
 BuildRequires: perl(ExtUtils::MakeMaker)
 BuildRequires: perl(ExtUtils::ParseXS)
 BuildRequires: perl(Module::Build)
+BuildRequires: perl(Test::More)
 BuildRequires: perl-devel
 
 BuildArch: noarch
