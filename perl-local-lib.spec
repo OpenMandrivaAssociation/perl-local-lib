@@ -2,12 +2,11 @@
 
 Name:       perl-%{upstream_name}
 Version:    2.000029
-Release:    1
-
+Release:    2
 Summary:    create and use a local lib/ for perl modules with PERL5LIB
 License:    GPL+ or Artistic
 Group:      Development/Perl
-Url:        https://search.cpan.org/dist/%{upstream_name}
+Url:        https://metacpan.org/release/local-lib
 Source0:    https://cpan.metacpan.org/authors/id/H/HA/HAARG/local-lib-%{version}.tar.gz
 
 BuildRequires:	make
